@@ -1,0 +1,5 @@
+firebase_functions~=0.5.0
+pytube
+google-api-python-client
+requests
+beautifulsoup4
